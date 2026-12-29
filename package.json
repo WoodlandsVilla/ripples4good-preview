@@ -1,0 +1,26 @@
+{
+  "name": "ripples4good-preview",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ripples4Good concept preview - rebrand of the Source4Supply website (exercise)",
+  "scripts": {
+    "prebuild": "node scripts/decode-images.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/prepare-static.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "build:preview": "npm run build"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
